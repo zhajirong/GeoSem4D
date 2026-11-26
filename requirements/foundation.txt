@@ -1,0 +1,10 @@
+transformers==4.57.6
+accelerate==1.13.0
+safetensors==0.7.0
+huggingface-hub==0.36.2
+numpy==1.26.1
+Pillow==11.3.0
+PyYAML
+scipy
+opencv-python
+einops

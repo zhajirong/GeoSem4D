@@ -14,7 +14,7 @@
 
 ## Installation
 
-Detector environment: Python 3.8, CUDA 11.3 and a working MPI runtime.
+Detector environment: Python 3.8, CUDA 11.3.
 
 ```bash
 conda create -n geosem4d python=3.8 -y

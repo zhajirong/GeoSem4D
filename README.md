@@ -47,7 +47,7 @@ Edit `experiments/experiments.yaml`:
 - `dataset_root`, `metadata`: UAV3D data and metadata locations.
 - `storage_root`: image storage location.
 - `foundation_cache_root`: VGGT/Qwen cache location.
-- `backbone_checkpoint`: pretrained Swin or ResNet-101 weights.
+- `backbone_checkpoint`: pretrained Swin weights.
 - `initial`: stage-one detector checkpoint for motion training.
 - `joint_initial`: motion checkpoint for identity training.
 - `tracking_targets`: training-scene identity cache.
@@ -75,7 +75,7 @@ python main.py train --experiment uav3d_motion
 python main.py train --experiment uav3d_tracking
 ```
 
-Set `initial` and `joint_initial` to the outputs of the preceding stages. Single-UAV profiles are `uav3d_single_r101`, `uav3d_single_motion` and `uav3d_single_tracking`.
+Set `initial` and `joint_initial` to the outputs of the preceding stages.
 
 ```bash
 python main.py train --experiment uav3d_motion \

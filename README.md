@@ -90,8 +90,6 @@ python main.py evaluate --experiment uav3d_motion \
   --output runs/uav3d_motion_val
 ```
 
-For tracking, evaluate `uav3d_tracking`, export identity features with `tools/export_joint_tracking_features.py`, and run `tracking/pub_test.py`. Use each script's `--help` for prediction, feature and dataset arguments.
-
 ## Acknowledgements
 
 GeoSem4D builds on UAV3D, BEVFusion, OpenMMLab, CenterPoint, VGGT and Qwen3-VL. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and licenses.

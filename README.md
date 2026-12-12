@@ -93,3 +93,16 @@ python main.py evaluate --experiment uav3d_motion \
 ## Acknowledgements
 
 GeoSem4D builds on UAV3D, BEVFusion, OpenMMLab, CenterPoint, VGGT and Qwen3-VL. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and licenses.
+
+
+### Citation
+
+If you find this work helpful, please cite it as:
+
+```bibtex
+@article{zha2026geosem4d,
+  title={GeoSem4D: Enhancing Spatiotemporal Collaborative Multi-Agent Perception via Geometry-Semantic Evidence},
+  author={Zha, Jirong and Su, Pengyang and Zhang, Jiarui and Yuan, Chun},
+  journal={arXiv preprint arXiv:2612.08119},
+  year={2026}
+}

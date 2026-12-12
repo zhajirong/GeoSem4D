@@ -1,6 +1,7 @@
 # GeoSem4D
 
 **Enhancing Spatiotemporal Collaborative Multi-Agent Perception via Geometry-Semantic Evidence**
+- **Paper**: https://arxiv.org/pdf/2612.08119
 
 ## Model
 

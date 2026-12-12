@@ -96,7 +96,7 @@ python main.py evaluate --experiment uav3d_motion \
 GeoSem4D builds on UAV3D, BEVFusion, OpenMMLab, CenterPoint, VGGT and Qwen3-VL. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and licenses.
 
 
-### Citation
+## Citation
 
 If you find this work helpful, please cite it as:
 
